@@ -1,5 +1,5 @@
 # Welcome to the Better Aurion Wiki!
-> Cliquez [ici]() pour voir la version française.
+> Cliquez [ici](https://github.com/BayDevCodes/better-aurion/wiki/Accueil) pour voir la version française.
 
 Better Aurion is a Discord bot written in javascript  
 for Junia students which is able to calculate their averages,  
