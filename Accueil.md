@@ -11,5 +11,6 @@ la note minimale à obtenir à la prochaine évaluation et de construire des cla
 - [Étudiant⸱e]()
 
 ## Problèmes & suggestions
-Si vous rencontrez un bug, quelque chose n'est pas clair dans les guides ou vous voulez proposer des nouvelles idées de fonctionnalités,  
+Si vous rencontrez un bug, quelque chose n'est pas clair dans les guides  
+ou vous voulez proposer des nouvelles idées de fonctionnalités,  
 vous pouvez rejoindre le serveur Discord de support [ici](https://discord.gg/sbnHtU835P).
