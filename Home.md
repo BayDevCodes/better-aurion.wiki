@@ -1,1 +1,15 @@
-Welcome to the better-aurion wiki!
+# Welcome to the Better Aurion Wiki!
+> Cliquez [ici]() pour voir la version française.
+
+Better Aurion is a Discord bot written in javascript  
+for Junia students which is able to calculate their averages,  
+the minimal mark needed for the next test and build rankings for the promotion.
+
+## Available guides
+- [Application manager]()
+- [Promotion referee]()
+- [Student]()
+
+## Issues & suggestions
+If you encounter a bug, something in the guides is unclear to you or you want to suggest new feature ideas,  
+you can join the Discord support server [here](https://discord.gg/sbnHtU835P)
