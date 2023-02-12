@@ -6,9 +6,9 @@ for Junia students which is able to calculate their averages,
 the minimal mark needed for the next test and build rankings for the promotion.
 
 ## Available guides
-- [Application manager]()
-- [Promotion referee]()
-- [Student]()
+- [Application manager](https://github.com/BayDevCodes/better-aurion/wiki/Application-manager-guide)
+- [Promotion referee](https://github.com/BayDevCodes/better-aurion/wiki/Promotion-referee-guide)
+- [Student](https://github.com/BayDevCodes/better-aurion/wiki/Student-guide)
 
 ## Issues & suggestions
 If you encounter a bug, something in the guides is unclear to you or you want to suggest new feature ideas,  
